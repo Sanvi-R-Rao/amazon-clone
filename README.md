@@ -1,6 +1,6 @@
 # Amazon Homepage Clone
 
-🔗 **Live Demo:** [https://netlify.app](https://netlify.app)
+🔗 **Live Demo:** https://charming-queijadas-1a1089.netlify.app/
 
 A static frontend clone of the Amazon homepage built using **HTML** and **CSS**.
 
